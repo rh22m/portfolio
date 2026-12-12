@@ -3,7 +3,7 @@ const PROJECTS = {
     index: 0,
     badge: '01 · Artist Full-length Album Visual Design',
     title: '한국적 모티프를 앨범 전반의 공통 시각 언어로',
-    lead: 'KAYA는 아티스트 Pipuh의 정규 앨범을 위한 비주얼 프로젝트입니다.<br>아티스트의 뿌리와 도약의 에너지를 얹은 현대적인 한국적 무드를 시각 언어로 풀어냈습니다.<br>이를 단청 심볼로 정제해 커버와 CD 패키지, 영상까지 하나의 세계관으로 연결했습니다.',
+    lead: 'KAYA는 아티스트 Pipuh의 정규 앨범을 위한 비주얼 프로젝트입니다.<br>한국적 분위기를 담은 심볼을 제작하고, 이를 커버와 CD 패키지, 홍보 영상에 적용했습니다.<br>매체마다 표현 방식은 달리하되 하나의 앨범으로 인식되는 시각적 연결을 만드는 데 집중했습니다.',
     heroBg: `url('assets/kaya/kaya overlay.png') right center / contain no-repeat, linear-gradient(135deg, #5b3b56 55%, #2b1d2e 100%)`,
     kpis: [
       { val: 'Symbol', lbl: '단청을 모티프로 한 심볼' },
@@ -14,7 +14,7 @@ const PROJECTS = {
     sections: [
       {
         heading: '1. 전통의 형상을 반복해서 사용할 수 있는 기하학적 구조로',
-        text: '건축물을 비바람에서 지키고 액운을 막는 단청의 수호 상징성과 엄격한 대칭 구조가 아티스트의 음악적 신념과 맞닿아, 핵심 모티프로 삼았습니다.<br>전통 이미지를 직접 배치하는 대신, 단청이 가진 대칭과 반복의 구조에 주목하여 재해석했습니다.',
+        text: '아티스트가 전달하고자 한 한국적인 인상을 표현하는 방법으로 단청을 모티프로 한 심볼을 제작했습니다.<br>전통 이미지를 직접 배치하는 대신, 단청이 가진 대칭과 반복의 구조에 주목하여 재해석했습니다.',
         gridClass: 'gallery-grid col',
         items: [
           { src: 'assets/kaya/symbol_process.png', cap: '단청의 대칭 구조를 형태의 기준으로 삼고, 운무(雲霧)의 흐름을 세부 선형에 반영했습니다.' },
@@ -32,7 +32,7 @@ const PROJECTS = {
       },
       {
         heading: '2. 화면에서 보던 앨범을, 손에 남는 형태로',
-        text: '맑은 하늘색 배경으로 전통의 무게감을 덜어 앨범의 해방감을 살리고,<br>어두운 기와 위 단청 심볼과 날카로운 글래스 레터링을 대비시켜 전통의 뿌리 위 동시대적 사운드를 시각화했습니다.',
+        text: '디지털 커버에서 형성한 인상이 실물에서도 이어지도록, 심볼과 색상의 관계를 패키지 전반에 적용했습니다.<br>정사각형 커버와 원형 CD처럼 형태가 다른 구성품에서도 같은 앨범으로 읽히도록 제작했습니다.',
         gridClass: 'gallery-grid',
         items: [
           { src: 'assets/kaya/process_01.png', cap: 'Process 01 · 주얼케이스 디자인 목업' },
@@ -47,7 +47,7 @@ const PROJECTS = {
         type: 'video',
         videos: [
           { src: 'assets/videos/kaya_highlight_medley.mp4', title: 'Highlight Medley', sub: '한국적 인상의 분위기를 전달하기 위해 도입부에 남산골한옥마을에서의 촬영 이미지를 사용했습니다.<br>이후 수록곡의 하이라이트가 이어지도록 전환되는 구간에서 메인 비주얼로 화면의 흐름을 바꿨습니다.' },
-          { src: 'assets/videos/kaya_3d_invite.mp4', title: '3D Release Party Invitation', sub: '평면 그래픽으로 담기 어려운 몰입감을 구현하고자 앨범의 시각 요소를 3D 장면으로 확장했습니다.<br>무드보드와 구도를 탐색한 뒤, 모델링과 카메라 워킹을 세팅해 시선을 모으도록 구성했습니다.' }
+          { src: 'assets/videos/kaya_3d_invite.mp4', title: '3D Release Party Invitation', sub: '앨범의 시각 요소를 3D 장면으로 확장해 릴리즈 파티 초대 영상을 제작했습니다.<br>몰입감 있는 카메라 이동과 전환을 통해 시선을 모으고 행사 정보를 확인하도록 구성했습니다.' }
         ]
       }      
     ]
@@ -114,7 +114,7 @@ const PROJECTS = {
     index: 2,
     badge: '03 · Mobile Platform Development & Deployment',
     title: '데이터 기반 올인원 배드민턴 플랫폼',
-    lead: 'RECO는 파트너 매칭부터 경기 기록과 분석, 장비 추천까지 연결하는 배드민턴 플랫폼입니다.<br>기존 동호회의 진입장벽과 매칭 앱의 주관적 급수 편차, 피드백 부재를 해결하고자 기획하였습니다.<br>시각 표현을 정리하고, UX/UI 설계와 개발, 홍보를 거쳐 플레이스토어에 배포했습니다.',
+    lead: 'RECO는 매칭부터 경기 기록과 분석, 장비 추천까지 연결하는 배드민턴 플랫폼입니다.<br>다양한 기능을 하나의 서비스로 이해할 수 있도록 시각 표현을 정리하고,<br>UX/UI 설계와 개발, 홍보를 거쳐 플레이스토어에 배포했습니다.',
     heroBg: `url('assets/reco/reco overlay.png') right center / contain no-repeat, linear-gradient(135deg, #0b192c 0%, #10375c 55%, #28b6f6 100%)`,
     kpis: [
       { val: 'UI/UX', lbl: '앱 인터페이스 총괄' },
@@ -142,12 +142,12 @@ const PROJECTS = {
       },
       {
         heading: '2. 매칭부터 경기 분석, 장비 추천까지',
-        text: '객관적 실력 검증과 일상 경기 데이터 분석을 연결하는 올인원 배드민턴 플랫폼. 배드민턴의 모든 순간을 하나의 플랫폼 안에서',
+        text: '배드민턴의 모든 순간을 하나의 플랫폼 안에서',
         gridClass: 'gallery-grid cols-3',
         items: [
           { src: 'assets/reco/reco_screen_01.png', cap: '매칭 목록에서 상대를 찾고, 경기 모드를 설정하도록 구성했습니다. 탐색에 필요한 정보와 시작 전 선택 항목을 구분해 구조화했습니다.' },
-          { src: 'assets/reco/reco_screen_02.png', cap: '워치 연동 점수판으로 랠리 흐름을 자동 수집해 자체 개발 RMR 티어를 산출하고, 온디바이스 AI로 상·하체 회전차와 타점 효율성을 기반으로 실시간 진단합니다.' },
-          { src: 'assets/reco/reco_screen_03.png', cap: '단일 분석에 그치지 않도록 플레이 스타일 분석으로 이어집니다. 맞춤 라켓 스펙 추천까지 연결해 실질적인 다음 행동을 제안합니다.' }
+          { src: 'assets/reco/reco_screen_02.png', cap: '경기 기록과 AI 영상 분석 결과를 수치와 그래프로 시각화했습니다. 점수 확인과 결과 해석 등 사용 목적에 따라 정보의 위계를 달리했습니다.' },
+          { src: 'assets/reco/reco_screen_03.png', cap: '플레이스타일과 추천 장비를 한눈에 파악하도록 정리했습니다. 공통된 색상과 UI 요소를 적용해 화면 간 일관성을 유지했습니다.' }
         ]
       },
       {
@@ -159,8 +159,147 @@ const PROJECTS = {
         ]
       },
       {
-        heading: '3. 화면 속 서비스를, 실제 사용자와 만나는 자리로',
-        text: '트레일러와 포스터로 서비스의 핵심 기능을 소개하고, 한국전자전(KES) 전시와 플레이스토어 배포로 공개했습니다.<br>배포와 전시에서 수집된 개선사항을 반영해 워치 터치 영역 확대, 되돌리기 제스처 개선과 홈 화면 RMR 가이드 UI 등의 고도화를 진행했습니다.',
+        heading: '3. Python 데이터 분석: 프로 선수 기준 AI 자세 분석 검증',
+        text: '실제 RECO AI 엔진에 탑재된 생체역학 기준 상수와 노이즈 필터링 수식을 검증했습니다.',
+        type: 'datalab',
+        customHtml: `
+          <div class="data-lab-box" id="python-analysis">
+            <div class="data-lab-header">
+              <div>
+                <span class="pill-mint">PYTHON DATA ANALYSIS · KINEMATIC &amp; SIGNAL LAB</span>
+                <h3>프로 선수 운동학 기준 데이터 기반 AI 자세 분석 알고리즘 검증</h3>
+                <p class="lab-sub">
+                  실제 RECO AI 엔진 소스코드(<code>badmintonAiEvaluator.ts</code>, <code>badmintonKinematicAnalyzer.ts</code>, <code>realtimeFootworkEngine.ts</code>)에 탑재된<br>프로 선수 생체역학 기준 상수와 필터링·점수화 수식을 Python(<code>NumPy</code>, <code>Pandas</code>, <code>Matplotlib</code>)으로 재현·검증했습니다.
+                </p>
+              </div>
+              <div style="font-size: 12px; color: #CBD5E1; text-align: left;">
+                <strong>분석 코드 &amp; 데이터 파일</strong><br>
+                <code>reco_kinematic_analysis.ipynb</code> / <code>.py</code><br>
+                <code>reco_kinematic_simulation_data.csv</code> (N=120)
+              </div>
+            </div>
+
+            <div class="kpi-strip">
+              <div class="kpi-card">
+                <small>REFERENCE · 준비/런지 무릎각</small>
+                <strong>80°– 145°</strong>
+                <span>준비 105–145° / 런지 80–125°<br>(가중치 38%)</span>
+              </div>
+              <div class="kpi-card">
+                <small>REFERENCE · 상체 기울기 &amp; 스탠스</small>
+                <strong>8°-26°/1.35x</strong>
+                <span>상체 전경각 8–26°<br>발목/어깨 폭비 1.35</span>
+              </div>
+              <div class="kpi-card">
+                <small>FOOTWORK ENGINE · 반응 &amp; 중앙 복귀</small>
+                <strong>≤450 / 800ms</strong>
+                <span>첫 반응 450ms 이내<br>홈 복귀 800ms 만점</span>
+              </div>
+              <div class="kpi-card">
+                <small>SIGNAL FILTERING · RMSE 오차 감소율</small>
+                <strong>-48.0%</strong>
+                <span>visibility≥0.5<br>선형 보간 (0.054 → 0.028)</span>
+              </div>
+            </div>
+
+            <div class="chart-card">
+              <img src="assets/reco/chart_kinematic_benchmark.png" alt="RECO Kinematic Benchmark Comparison Chart" loading="lazy" />
+              <p class="chart-caption">
+                <strong>[시각화 1] 숙련도별(프로 벤치마크 vs 중급 동호인 vs 입문자, N=120) 핵심 운동학 지표 및 RECO AI 종합 점수 비교:</strong>
+                프로 선수 기준 구간(<code>PRO_REFERENCE Band</code>) 대비, 입문자 그룹은 런지 시 무릎 각도가 평균 <code>135.7°</code>로 중심이 높고, 타구 후 코트 중앙 복귀 시간(<code>1495.1ms</code>)이 프로 기준(<code>814.8ms</code>) 대비 약 1.83배 지연됨을 확인했습니다. 이에 따라 RECO 종합 점수(<code>Posture 26% + Footwork 34% + Swing 25% + Court 15%</code>)가 명확한 변별력(91.8점 vs 79.7점 vs 64.0점)을 확보합니다.
+              </p>
+            </div>
+
+            <div class="chart-card">
+              <img src="assets/reco/chart_confidence_filter.png" alt="RECO Confidence Filter Trajectory Chart" loading="lazy" />
+              <p class="chart-caption">
+                <strong>[시각화 2] 고속 스윙 구간 모션 블러 노이즈 제거(<code>applyConfidenceFilter</code>) 검증:</strong>
+                30fps 스매시 랠리 시 손목 랜드마크 신뢰도(<code>visibility</code>)가 <code>0.5</code> 미만으로 급락하는 구간(붉은 음영)에서 원시 MediaPipe 좌표는 <code>RMSE 0.054</code>의 급격한 튐 현상을 보이나, 타임스탬프 기반 선형 보간 적용 후 오차가 <code>RMSE 0.028(-48.0%)</code>로 안정화되어 오진단을 방지합니다.
+              </p>
+            </div>
+
+            <div class="bridge-callout">
+              <strong class="bridge-title">데이터 분석 → 그래픽·UI 디자인 시사점</strong>
+              <p>
+                1) <strong>복잡한 생체역학 수치를 4대 핵심 축으로 압축 시각화:</strong> 관절 각도(°), 반응속도(ms), 사다리꼴 원근 보정 좌표 등 10여 개의 원시 변수를<br>사용자가 코트 위에서 3초 내 직관적으로 인지할 수 있도록 <strong>종합 점수 배지 + 강점(Pros)/보완점(Cons) 카드 + 방사형 차트</strong>의 3단계 시각 위계로 번역했습니다.<br>
+                <br>
+                2) <strong>시그널 보정 신뢰도의 투명한 UX 표현:</strong> 촬영 구도·가시성 점수(<code>playerVisibilityScore</code>)를 별도 지표로 산출해<br>사용자가 스스로 촬영 각도를 교정하도록 유도하는 가이드 그래픽을 설계했습니다.
+              </p>
+            </div>
+
+            <div class="sim-panel">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <strong style="font-size: 15px; color: #F8FAFC;">Interactive Simulator · RECO 실제 가중치 알고리즘 실시간 체험</strong>
+                <span style="font-size: 12px; color: #94A3B8;">슬라이더를 조절해 프로 선수 기준 대비 점수 변화를 확인하세요</span>
+              </div>
+              <div class="sim-controls">
+                <div class="sim-control">
+                  <label><span>런지 무릎 각도 (프로: 80–125°)</span><strong id="val-knee" style="color:var(--reco-mint);">96°</strong></label>
+                  <input type="range" id="inp-knee" min="70" max="165" value="96" oninput="updateSim()">
+                </div>
+                <div class="sim-control">
+                  <label><span>중앙 홈 복귀 시간 (프로: ≤800ms)</span><strong id="val-recov" style="color:var(--reco-mint);">820ms</strong></label>
+                  <input type="range" id="inp-recov" min="500" max="2000" step="20" value="820" oninput="updateSim()">
+                </div>
+                <div class="sim-control">
+                  <label><span>스플릿 스텝 수행률 (프로: ≥80%)</span><strong id="val-split" style="color:var(--reco-mint);">85%</strong></label>
+                  <input type="range" id="inp-split" min="10" max="100" step="5" value="85" oninput="updateSim()">
+                </div>
+              </div>
+              <div class="sim-result">
+                <div>
+                  <span style="font-size: 12px; color: #94A3B8;">예측 RECO 자세·풋워크 종합 점수</span>
+                  <div style="font-size: 28px; font-weight: 700; font-family: 'JetBrains Mono', monospace; color: var(--reco-mint);" id="sim-total">91점</div>
+                </div>
+                <div style="font-size: 13px; color: #E2E8F0; max-width: 620px;" id="sim-feedback">
+                  프로 선수에 부합하는 낮은 무게 중심과 빠른 홈 포지션 회귀 리듬을 유지하고 있습니다.
+                </div>
+              </div>
+            </div>
+
+            <details class="code-details">
+              <summary>Python 분석 핵심 코드 보기 (reco_kinematic_analysis.py 발췌)</summary>
+              <pre><code>import numpy as np
+import pandas as pd
+
+# RECO AI 엔진(badmintonAiEvaluator.ts / realtimeFootworkEngine.ts) 프로 선수 기준 상수
+PRO_REFERENCE = {
+    "readyKneeAngle": (105.0, 145.0),
+    "lungeKneeAngle": (80.0, 125.0),
+    "trunkLean": (8.0, 26.0),
+    "stanceRatio": 1.35,
+    "reactionMs_opt": 450.0,
+    "recoveryMs_opt": 800.0,
+}
+
+def range_score(val: float, mn: float, mx: float) -&gt; float:
+    if mn &lt;= val &lt;= mx:
+        return 100.0
+    center, width = (mn + mx) / 2.0, (mx - mn) / 2.0
+    diff = abs(val - center) - width
+    return float(np.clip(100.0 - diff * 2.2, 35.0, 100.0))
+
+def score_recovery(ms: float) -&gt; float:
+    if ms &lt;= 800.0: return 100.0
+    if ms &gt;= 2000.0: return 30.0
+    return float(np.clip(100.0 - ((ms - 800.0) / 1200.0) * 70.0, 0.0, 100.0))
+
+# 종합 점수 가중치 (evaluateBadmintonAiSet): Posture 26% + Footwork 34% + Swing 25% + Court 15%</code></pre>
+            </details>
+
+            <div class="py-links">
+              <a class="py-btn" href="python/reco_kinematic_analysis.py" download>reco_kinematic_analysis.py ↓</a>
+              <a class="py-btn" href="python/reco_kinematic_analysis.ipynb" download>reco_kinematic_analysis.ipynb ↓</a>
+              <a class="py-btn" href="python/reco_kinematic_simulation_data.csv" download>reco_kinematic_simulation_data.csv ↓</a>
+              <a class="py-btn" href="python/rmr_rating_model.py" download>rmr_rating_model.py ↓</a>
+              <a class="py-btn" href="python/mediapipe_pose_eval.py" download>mediapipe_pose_eval.py ↓</a>
+            </div>
+          </div>
+        `
+      },
+      {
+        heading: '4. 화면 속 서비스를, 실제 사용자와 만나는 자리로',
+        text: '트레일러와 포스터로 서비스의 핵심 기능을 소개하고,<br>한국전자전(KES) 전시와 플레이스토어 배포로 공개했습니다.',
         gridClass: 'gallery-grid ratio-2-1',
         items: [
           { src: 'assets/reco/exhibition_prep.png', cap: '서비스 홍보와 앱 배포' },
